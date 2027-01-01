@@ -34,6 +34,7 @@ Myntra-Clone/
 ├── LICENSE           # MIT license
 └── images/
     ├── myntra_logo.webp
+    ├── banner.jpg
     ├── offers/       # offer cards
     └── categories/   # category cards
 ```
